@@ -42,14 +42,14 @@
     @apply text-white bg-red-500 hover:bg-red-600;
 }
 .btn-large {
-    @apply px-6 py-3 text-lg;
+    @apply px-4 py-2 text-base md:px-6 md:py-3 md:text-lg;
 }
 
 .navbar {
-    @apply flex items-center bg-orange-700 text-white uppercase;
+    @apply flex flex-col items-center bg-orange-700 text-white uppercase md:flex-row md:justify-between;
 }
 .nav-link {
-    @apply px-4 py-4;
+    @apply px-4 py-3 md:py-4;
     border-bottom: 5px solid var(--color-orange-700);
 }
 .nav-link:hover {
@@ -63,6 +63,9 @@
 div.card {
     @apply p-4;
     width: 20em;
+    max-width: 100%;
+    /* long unbreakable tokens (e.g. dotted Python exception names) must wrap */
+    overflow-wrap: anywhere;
 }
 
 div.card h3 {
@@ -70,7 +73,7 @@ div.card h3 {
 }
 
 .resource-title {
-    @apply text-center text-4xl p-4
+    @apply text-center text-2xl md:text-4xl p-4
 }
 
 /* live-feed status line on the resources page; hidden when empty */
@@ -82,7 +85,7 @@ div.card h3 {
 }
 
 .page-hero-title {
-    @apply text-center text-5xl text-gray-800 font-thin p-4
+    @apply text-center text-4xl md:text-5xl text-gray-800 font-thin p-4
 }
 
 blockquote {
@@ -103,7 +106,7 @@ blockquote .author {
 }
 
 .upwork-testimonials img {
-    @apply w-1/2 p-4
+    @apply w-full p-4 md:w-1/2
 }
 
 .container .p-4 {
@@ -142,16 +145,16 @@ blockquote .author {
     @apply mt-6 inline-block rounded-lg border-2 border-yellow-600 px-8 py-4;
 }
 
-/* left/right split layout (e.g. the "Trusted Expert" section) */
+/* left/right split layout (e.g. the "Trusted Expert" section); stacks on mobile */
 .cols {
-    @apply flex items-center justify-between gap-10;
+    @apply flex flex-col items-center justify-center gap-4 md:flex-row md:justify-between md:gap-10;
 }
 .col {
     @apply flex-1;
 }
 .col.left {
-    @apply text-left;
+    @apply md:text-left;
 }
 .col.right {
-    @apply text-right;
+    @apply md:text-right;
 }
