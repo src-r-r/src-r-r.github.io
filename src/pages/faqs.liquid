@@ -1,0 +1,216 @@
+{% layout "_layouts/dgtstatic/base.liquid" %}
+
+{% block title %}FAQs | AI Automation Consultant — Portland, OR{% endblock %}
+
+{% block meta_description %}Answers to real client questions about AI automation: what an AI agent is, how much it costs, how long projects take, Zapier vs Make vs custom code, and how we work together.{% endblock %}
+{% assign social_title = "FAQs | AI Automation Consultant — Portland, OR" %}
+{% assign social_description = "Answers to real client questions about AI automation: what an AI agent is, how much it costs, how long projects take, Zapier vs Make vs custom code, and how we work together." %}
+
+{% block jsonld_extra %},
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is an AI agent, in plain English?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An AI agent is a program that uses a language model — like OpenAI's GPT or Anthropic's Claude — to carry out a specific job for you. Unlike a chatbot that only replies to text, an agent can look up information, follow a defined process, and take actions in the software you already use. For example, one agent I built reads incoming support emails, drafts a reply in the owner's voice, and waits for a one-click approval before it sends."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does AI automation cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A single workflow, or a single AI agent, starts at $999. Most small businesses I work with spend $1,500 to $5,000 in their first quarter, which covers a few workflows and one agent. You get a fixed quote before any work begins, and the free consultation will tell you exactly where you would land."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a project take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A straightforward workflow in Zapier or Make is typically live within a few days. A custom AI agent that plugs into your existing tools usually takes two to four weeks from the first call to a working system. You get a written timeline in your quote, and I hold myself to it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to hire a full-time developer for this?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No — for most small businesses, that is the expensive path. A full-time developer costs well over $100,000 a year and tends to over-engineer problems that a workflow can solve. I build exactly what your business needs, document it so you are never locked in, and stay available for changes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zapier, Make, or custom code — which is right for me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Zapier and Make are the right tools when you are connecting apps you already use in simple, step-by-step sequences; they are fast to build and cheap to maintain. I write custom code in Python or JavaScript when a job needs real logic, data processing, or an integration those tools cannot do. On the free call I will tell you which tool fits each job — including when a tool is cheaper than hiring me."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I am not tech-savvy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most of my clients are not, and that is normal. I explain everything in plain English, I document every system I build, and you get a short walkthrough video for each one. If a decision needs a trade-off, I lay out the options in plain terms and let you choose."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work with the tools we already use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. I integrate with the software you already pay for — CRMs like HubSpot and Salesforce, accounting tools, spreadsheets, email, payment processors, Slack, Google Workspace, and Notion. If a tool has no API, I will find a workaround or tell you honestly when it is not worth forcing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who maintains everything after launch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You own everything: the accounts, the code, and the documentation, so you are never locked in. I offer an optional monthly retainer for monitoring, updates, and small changes, but nothing breaks if you do not want it. When a tool's pricing or features change, the retainer covers the fix."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you only work with Portland businesses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "I am based in Portland, Oregon, and I am happy to meet in person, but most of my work is remote. I work with small and mid-sized businesses across the Pacific Northwest and the United States. Time zones within the US are easy to coordinate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do we get started?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send me an email or book a free one-hour consultation. We will walk through one or two real processes in your business, I will show you what is automatable, and you will leave with a written scope and a fixed quote. There is no obligation and no jargon — just a plan."
+          }
+        }
+      ]
+    }{% endblock %}
+
+{% comment %} MAIN BODY {% endcomment %}
+{% block main %}
+
+<h1 class="page-hero-title">Frequently Asked Questions</h1>
+
+<p class="max-w-3xl">
+  These are the questions small business owners actually ask me before we start,
+  answered the way I would answer them over coffee. If yours is not here,
+  <a href="mailto:jordan@damngood.tech" class="text-orange-600">ask me directly</a> —
+  the first conversation is free.
+</p>
+
+<div class="flex flex-wrap">
+    <div class="border-1 border-solid border-orange-400 m-4 w-full p-4">
+        <h3 class="font-bold text-lg">What is an AI agent, in plain English?</h3>
+        <p class="mt-2">
+          An AI agent is a program that uses a language model — like OpenAI's GPT or
+          Anthropic's Claude — to carry out a specific job for you. Unlike a chatbot that
+          only replies to text, an agent can look up information, follow a defined process,
+          and take actions in the software you already use. For example, one agent I built
+          reads incoming support emails, drafts a reply in the owner's voice, and waits for
+          a one-click approval before it sends.
+        </p>
+    </div>
+    <div class="border-1 border-solid border-orange-400 m-4 w-full p-4">
+        <h3 class="font-bold text-lg">How much does AI automation cost?</h3>
+        <p class="mt-2">
+          A single workflow, or a single AI agent, starts at $999. Most small businesses I
+          work with spend $1,500 to $5,000 in their first quarter, which covers a few
+          workflows and one agent. You get a fixed quote before any work begins, and the
+          free consultation will tell you exactly where you would land.
+        </p>
+    </div>
+    <div class="border-1 border-solid border-orange-400 m-4 w-full p-4">
+        <h3 class="font-bold text-lg">How long does a project take?</h3>
+        <p class="mt-2">
+          A straightforward workflow in Zapier or Make is typically live within a few days.
+          A custom AI agent that plugs into your existing tools usually takes two to four
+          weeks from the first call to a working system. You get a written timeline in your
+          quote, and I hold myself to it.
+        </p>
+    </div>
+    <div class="border-1 border-solid border-orange-400 m-4 w-full p-4">
+        <h3 class="font-bold text-lg">Do I need to hire a full-time developer for this?</h3>
+        <p class="mt-2">
+          No — for most small businesses, that is the expensive path. A full-time developer
+          costs well over $100,000 a year and tends to over-engineer problems that a
+          workflow can solve. I build exactly what your business needs, document it so you
+          are never locked in, and stay available for changes.
+        </p>
+    </div>
+    <div class="border-1 border-solid border-orange-400 m-4 w-full p-4">
+        <h3 class="font-bold text-lg">Zapier, Make, or custom code — which is right for me?</h3>
+        <p class="mt-2">
+          Zapier and Make are the right tools when you are connecting apps you already use
+          in simple, step-by-step sequences; they are fast to build and cheap to maintain.
+          I write custom code in Python or JavaScript when a job needs real logic, data
+          processing, or an integration those tools cannot do. On the free call I will tell
+          you which tool fits each job — including when a tool is cheaper than hiring me.
+        </p>
+    </div>
+    <div class="border-1 border-solid border-orange-400 m-4 w-full p-4">
+        <h3 class="font-bold text-lg">What if I am not tech-savvy?</h3>
+        <p class="mt-2">
+          Most of my clients are not, and that is normal. I explain everything in plain
+          English, I document every system I build, and you get a short walkthrough video
+          for each one. If a decision needs a trade-off, I lay out the options in plain
+          terms and let you choose.
+        </p>
+    </div>
+    <div class="border-1 border-solid border-orange-400 m-4 w-full p-4">
+        <h3 class="font-bold text-lg">Can you work with the tools we already use?</h3>
+        <p class="mt-2">
+          Yes. I integrate with the software you already pay for — CRMs like HubSpot and
+          Salesforce, accounting tools, spreadsheets, email, payment processors, Slack,
+          Google Workspace, and Notion. If a tool has no API, I will find a workaround or
+          tell you honestly when it is not worth forcing.
+        </p>
+    </div>
+    <div class="border-1 border-solid border-orange-400 m-4 w-full p-4">
+        <h3 class="font-bold text-lg">Who maintains everything after launch?</h3>
+        <p class="mt-2">
+          You own everything: the accounts, the code, and the documentation, so you are
+          never locked in. I offer an optional monthly retainer for monitoring, updates,
+          and small changes, but nothing breaks if you do not want it. When a tool's
+          pricing or features change, the retainer covers the fix.
+        </p>
+    </div>
+    <div class="border-1 border-solid border-orange-400 m-4 w-full p-4">
+        <h3 class="font-bold text-lg">Do you only work with Portland businesses?</h3>
+        <p class="mt-2">
+          I am based in Portland, Oregon, and I am happy to meet in person, but most of my
+          work is remote. I work with small and mid-sized businesses across the Pacific
+          Northwest and the United States. Time zones within the US are easy to coordinate.
+        </p>
+    </div>
+    <div class="border-1 border-solid border-orange-400 m-4 w-full p-4">
+        <h3 class="font-bold text-lg">How do we get started?</h3>
+        <p class="mt-2">
+          Send me an email or book a free one-hour consultation. We will walk through one
+          or two real processes in your business, I will show you what is automatable, and
+          you will leave with a written scope and a fixed quote. There is no obligation and
+          no jargon — just a plan.
+        </p>
+    </div>
+</div>
+
+<p class="max-w-3xl mt-2">
+  Looking for deeper reading? My
+  <a href="/pages/resources/" class="text-orange-600">free resources feed</a> has 75+
+  articles on AI, automation, and building for the web.
+</p>
+
+<div class="content-center text-center uppercase bg-black text-white my-8">
+    <h3 class="p-4">Ready to stop doing manual work?</h3>
+    <div class="p-4 pb-8">
+      <a class="p-2 btn btn-primary btn-large" href="mailto:jordan@damngood.tech"> Let's Get Started! </a>
+    </div>
+</div>
+
+{% endblock %}

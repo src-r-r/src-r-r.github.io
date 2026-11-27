@@ -22,3 +22,8 @@ noreferrer
 playsinline
 srcrr
 stylesheet
+automatable
+automations
+Eleventy
+Vite
+Rollup

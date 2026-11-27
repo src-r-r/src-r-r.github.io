@@ -31,6 +31,10 @@
   {% assign segs = page.url | split: "/" %}
   {% assign page_name = "" %}
   {% for s in segs %}{% if s != "" %}{% assign page_name = s %}{% endif %}{% endfor %}
+  {% assign breadcrumb_name = page_name | replace: "-", " " | capitalize %}
+  {% case page_name %}
+    {% when "faqs" %}{% assign breadcrumb_name = "FAQs" %}
+  {% endcase %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -72,7 +76,7 @@
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "{{ page_name | replace: "-", " " | capitalize }}",
+            "name": "{{ breadcrumb_name }}",
             "item": "https://damngood.tech{{ page.url }}"
           }{% endunless %}
         ]
