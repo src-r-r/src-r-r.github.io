@@ -1,0 +1,62 @@
+---
+permalink: /404.html
+---
+{% layout "_layouts/dgtstatic/base.liquid" %}
+
+{% comment %}
+Branded 404 served by GitHub Pages for every unmatched path.
+Safety net while the old-URL redirect stubs do the real work.
+See docs/seo-geo-analysis-2026.md (P0.5).
+{% endcomment %}
+
+{% block title %}Page Not Found - Damn Good Technology{% endblock %}
+
+{% block meta_description %}The page you were looking for moved or is gone. Jump back to the home page, projects, testimonials, or free resources at damngood.tech.{% endblock %}
+
+{% block robots %}noindex, follow{% endblock %}
+
+{% block other_meta %}
+  <!-- Canonical URL: this page is noindex, so it points at the home page -->
+  <link rel="canonical" href="https://damngood.tech/">
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:url" content="https://damngood.tech/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Damn Good Technology" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Page Not Found - Damn Good Technology" />
+  <meta property="og:description" content="The page you were looking for moved or is gone. Jump back to the home page, projects, testimonials, or free resources at damngood.tech." />
+  <meta property="og:image" content="https://damngood.tech/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter Card Meta Tags -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:site" content="@DamnGoodTech" />
+  <meta property="twitter:creator" content="@DamnGoodTech" />
+  <meta property="twitter:title" content="Page Not Found - Damn Good Technology" />
+  <meta property="twitter:description" content="The page you were looking for moved or is gone. Jump back to the home page, projects, testimonials, or free resources at damngood.tech." />
+  <meta property="twitter:image" content="https://damngood.tech/images/og-image.png">
+  <meta property="twitter:url" content="https://damngood.tech/" />
+{% endblock %}
+
+{% block main %}
+  <div class="content-center text-center bg-gray-900 text-white">
+    <div class="p-8 md:p-16">
+      <h1 class="text-7xl md:text-9xl font-bold text-yellow-600">404</h1>
+      <h2 class="text-2xl md:text-4xl font-bold mt-4">Page Not Found</h2>
+      <p class="text-lg md:text-xl mt-4 text-gray-300">
+        This page moved, or never existed. Head back to a live page:
+      </p>
+      <div class="action-buttons flex flex-wrap justify-center p-4 mt-6">
+        <a class="m-2 btn btn-primary btn-large" href="/">Home</a>
+        <a class="m-2 btn btn-secondary btn-large" href="/pages/projects/">Projects</a>
+        <a class="m-2 btn btn-secondary btn-large" href="/pages/testimonials/">Testimonials</a>
+        <a class="m-2 btn btn-secondary btn-large" href="/pages/resources/">Free Resources</a>
+      </div>
+      <p class="mt-8 text-gray-300">
+        Or <a href="mailto:jordan@damngood.tech" class="text-yellow-500 underline">email me directly</a>.
+      </p>
+    </div>
+  </div>
+{% endblock %}

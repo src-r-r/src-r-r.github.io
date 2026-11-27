@@ -1,0 +1,10 @@
+{% comment %}
+Redirect stub: the old /faqs/ URL (indexed since the pre-2026 site) will be
+recreated as /pages/faqs/ (P1.4 in docs/seo-geo-analysis-2026.md). Until
+then this keeps the indexed URL alive.
+{% endcomment %}
+{% layout "_layouts/dgtstatic/redirect.liquid" %}
+
+{% assign page_title = "FAQs" %}
+{% assign page_description = "This page has moved. Frequently asked questions about working with Jordan Hewitt now live at /pages/faqs/." %}
+{% assign redirect_to = "/pages/faqs/" %}

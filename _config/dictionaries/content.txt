@@ -10,3 +10,15 @@ Upwork
 humandate
 truncatewords
 Rathberg
+noindex
+autoplay
+damngood
+endcomment
+extralight
+gitea
+nowrap
+noopener
+noreferrer
+playsinline
+srcrr
+stylesheet
