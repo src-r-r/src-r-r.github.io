@@ -1,5 +1,5 @@
 {% layout "_layouts/dgtstatic/skeleton.liquid" %}
-{% block meta_description %}Jordan Hewitt (Damn Good Technology) is a Portland-based AI & Automation Expert. Ready to superCHARGE your business. ⚡ Practice kindness. Innovate radically.{% endblock %}
+{% block meta_description %}AI & automation consultant in Portland, OR. Jordan Hewitt (Damn Good Technology) builds custom AI agents, workflow automation, and websites for small businesses. 15+ years experience. Free consultation.{% endblock %}
 
 
 {% block other_meta %}
@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="Damn Good Technology" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="{{ social_title | default: 'Damn Good Technology' }}" />
-  <meta property="og:description" content="{{ social_description | default: 'Jordan Hewitt (Damn Good Technology) is a Portland-based AI & Automation Expert. Ready to superCHARGE your business. Practice kindness. Innovate radically.' }}" />
+  <meta property="og:description" content="{{ social_description | default: 'AI & automation consultant in Portland, OR. Jordan Hewitt (Damn Good Technology) builds custom AI agents, workflow automation, and websites for small businesses. 15+ years experience. Free consultation.' }}" />
   <meta property="og:image" content="https://damngood.tech/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -23,34 +23,61 @@
   <meta property="twitter:site" content="@DamnGoodTech" />
   <meta property="twitter:creator" content="@DamnGoodTech" />
   <meta property="twitter:title" content="{{ social_title | default: 'Damn Good Technology' }}" />
-  <meta property="twitter:description" content="{{ social_description | default: 'Jordan Hewitt (Damn Good Technology) is a Portland-based AI & Automation Expert. Ready to superCHARGE your business. Practice kindness. Innovate radically.' }}" />
+  <meta property="twitter:description" content="{{ social_description | default: 'AI & automation consultant in Portland, OR. Jordan Hewitt (Damn Good Technology) builds custom AI agents, workflow automation, and websites for small businesses. 15+ years experience. Free consultation.' }}" />
   <meta property="twitter:image" content="https://damngood.tech/images/og-image.png">
   <meta property="twitter:url" content="https://damngood.tech{{ page.url | replace: "/index.html", "/" }}" />
 
   <!-- Structured Data -->
+  {% assign segs = page.url | split: "/" %}
+  {% assign page_name = "" %}
+  {% for s in segs %}{% if s != "" %}{% assign page_name = s %}{% endif %}{% endfor %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Jordan Hewitt",
-    "url": "https://damngood.tech/",
-    "email": "mailto:jordan@damngood.tech",
-    "jobTitle": "AI & Automation Expert",
-    "description": "Jordan Hewitt (Damn Good Technology) is a Portland-based AI and Automation Expert. Practice kindness. Innovate radically.",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Portland",
-      "addressRegion": "OR",
-      "addressCountry": "US"
-    },
-    "sameAs": [
-      "https://www.youtube.com/@DamnGoodTech",
-      "https://medium.com/@DamnGoodTech",
-      "https://github.com/src-r-r",
-      "https://www.upwork.com/freelancers/~0105fc69312e2da97a",
-      "https://x.com/@DamnGoodTek/",
-      "https://rumble.com/user/DamnGoodTech",
-      "https://mastodon.social/@damngoodtech"
+    "@graph": [
+      {
+        "@type": "Person",
+        "name": "Jordan Hewitt",
+        "url": "https://damngood.tech/",
+        "email": "mailto:jordan@damngood.tech",
+        "jobTitle": "AI & Automation Expert",
+        "description": "Jordan Hewitt (Damn Good Technology) is a Portland-based AI and Automation Expert. Practice kindness. Innovate radically.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Portland",
+          "addressRegion": "OR",
+          "addressCountry": "US"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/jordan-h-a78122163/",
+          "https://www.youtube.com/@DamnGoodTech",
+          "https://medium.com/@DamnGoodTech",
+          "https://github.com/src-r-r",
+          "https://www.upwork.com/freelancers/~0105fc69312e2da97a",
+          "https://x.com/@DamnGoodTek/",
+          "https://rumble.com/user/DamnGoodTech",
+          "https://mastodon.social/@damngoodtech"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://damngood.tech/"
+          }
+          {% unless page.url == "/" %},
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "{{ page_name | replace: "-", " " | capitalize }}",
+            "item": "https://damngood.tech{{ page.url }}"
+          }{% endunless %}
+        ]
+      }
+      {% block jsonld_extra %}{% endblock %}
     ]
   }
   </script>

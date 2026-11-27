@@ -1,7 +1,45 @@
 {% layout '_layouts/dgtstatic/base.liquid' %}
-{% block title %}Jordan Hewitt | Get More Done with Automation &amp; AI{% endblock %}
-{% assign social_title = "Jordan Hewitt | Get More Done with Automation & AI" %}
-{% assign social_description = "Jordan Hewitt (Damn Good Technology) is a Portland-based AI & Automation Expert. Ready to superCHARGE your business. Practice kindness. Innovate radically." %}
+{% block title %}Jordan Hewitt | AI &amp; Automation Consultant — Portland, OR{% endblock %}
+{% assign social_title = "Jordan Hewitt | AI & Automation Consultant — Portland, OR" %}
+{% assign social_description = "AI & automation consultant in Portland, OR. Jordan Hewitt (Damn Good Technology) builds custom AI agents, workflow automation, and websites for small businesses. 15+ years experience. Free consultation." %}
+{% block jsonld_extra %},
+    {
+      "@type": "ProfessionalService",
+      "name": "Damn Good Technology",
+      "description": "AI and automation consulting in Portland, OR: custom AI agents, workflow automation (Zapier, Make, n8n, APIs), and customer-facing websites for small and mid-sized businesses.",
+      "url": "https://damngood.tech/",
+      "email": "jordan@damngood.tech",
+      "founder": {
+        "@type": "Person",
+        "name": "Jordan Hewitt"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Portland",
+        "addressRegion": "OR",
+        "addressCountry": "US"
+      },
+      "areaServed": "Portland, OR",
+      "priceRange": "$999+",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "Custom AI Agents" }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "Workflow Automation" }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "Websites" }
+          }
+        ]
+      }
+    }{% endblock %}
 {% comment %} MAIN BODY {% endcomment %}
 {% block main %}
   <div class="splash content-center text-center uppercase" style="height: 450pt;">
@@ -11,7 +49,7 @@
       muted
       loop
       playsinline
-      preload="auto"
+      preload="metadata"
       poster="/media/bike-hero-poster.jpg"
       src="/media/bike-hero.mp4"
       aria-hidden="true"

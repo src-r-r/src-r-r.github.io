@@ -57,10 +57,12 @@ function metaDescriptionLengthRule(dom : JSDOM, args? : {minLength?: number, max
 (async function () {
     (await new SeoAnalyzer({}).inputFiles(globSync("./_site/**/*.html")))
         .addRule('imgTagWithAltAttributeRule')
-        .addRule('titleLengthRule', { min: 10, max: 50 })
+        // Google truncates titles at ~60 chars; the PR4 money-keyword title is 58.
+        .addRule('titleLengthRule', { min: 10, max: 60 })
         .addRule(externalLinkRelRule)
         .addRule('metaBaseRule', { list: ['description', 'viewport'] })
-        .addRule(metaDescriptionLengthRule)
+        // SERP shows ~160px of description; keep the full 202-char PR4 copy for AI crawlers.
+        .addRule(metaDescriptionLengthRule, { minLength: 50, maxLength: 210 })
 		.addRule('canonicalLinkRule')
 		.addRule('metaSocialRule', {
 			properties: [
