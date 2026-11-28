@@ -1,45 +1,18 @@
 {% layout '_layouts/dgtstatic/base.liquid' %}
 {% block title %}Jordan Hewitt | AI &amp; Automation Consultant — Portland, OR{% endblock %}
-{% assign social_title = "Jordan Hewitt | AI & Automation Consultant — Portland, OR" %}
-{% assign social_description = "AI & automation consultant in Portland, OR. Jordan Hewitt (Damn Good Technology) builds custom AI agents, workflow automation, and websites for small businesses. 15+ years experience. Free consultation." %}
-{% block jsonld_extra %},
-    {
-      "@type": "ProfessionalService",
-      "name": "Damn Good Technology",
-      "description": "AI and automation consulting in Portland, OR: custom AI agents, workflow automation (Zapier, Make, n8n, APIs), and customer-facing websites for small and mid-sized businesses.",
-      "url": "https://damngood.tech/",
-      "email": "jordan@damngood.tech",
-      "founder": {
-        "@type": "Person",
-        "name": "Jordan Hewitt"
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Portland",
-        "addressRegion": "OR",
-        "addressCountry": "US"
-      },
-      "areaServed": "Portland, OR",
-      "priceRange": "$999+",
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Services",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": { "@type": "Service", "name": "Custom AI Agents" }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": { "@type": "Service", "name": "Workflow Automation" }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": { "@type": "Service", "name": "Websites" }
-          }
-        ]
-      }
-    }{% endblock %}
+{% assign social_title = 'Jordan Hewitt | AI & Automation Consultant — Portland, OR' %}
+{% assign social_description = 'AI & automation consultant in Portland, OR. Jordan Hewitt (Damn Good Technology) builds custom AI agents, workflow automation, and websites for small businesses. 15+ years experience. Free consultation.' %}
+{% block jsonld_extra -%}
+  , { "@type": "ProfessionalService", "name": "Damn Good Technology", "description": "AI and automation consulting in
+  Portland, OR: custom AI agents, workflow automation (Zapier, Make, n8n, APIs), and customer-facing websites for small
+  and mid-sized businesses.", "url": "https://damngood.tech/", "email": "jordan@damngood.tech", "founder": { "@type":
+  "Person", "name": "Jordan Hewitt" }, "address": { "@type": "PostalAddress", "addressLocality": "Portland",
+  "addressRegion": "OR", "addressCountry": "US" }, "areaServed": "Portland, OR", "priceRange": "$999+",
+  "hasOfferCatalog": { "@type": "OfferCatalog", "name": "Services", "itemListElement": [ { "@type": "Offer",
+  "itemOffered": { "@type": "Service", "name": "Custom AI Agents" } }, { "@type": "Offer", "itemOffered": { "@type":
+  "Service", "name": "Workflow Automation" } }, { "@type": "Offer", "itemOffered": { "@type": "Service", "name":
+  "Websites" } } ] } }
+{%- endblock %}
 {% comment %} MAIN BODY {% endcomment %}
 {% block main %}
   <div class="splash content-center text-center uppercase" style="height: 450pt;">
@@ -73,24 +46,22 @@
     </div>
   </div>
 
-  <div class="content-center text-center uppercase">
+  <div class="content-center text-center">
     <div class="bg-black text-yellow-600 py-6 md:py-10">
       <div class="cols">
-        <div class="col left text-center md:text-left md:ml-40">
-          <h2 class="text-6xl md:text-9xl font-bold">&#10026;</h2>
+        <div class="col left text-center md:text-left md:ml-20">
+          <h2 class="text-9xl md:text-9xl font-bold text-center">&#10026;</h2>
         </div>
-        <div class="col right text-center md:text-right md:mr-40">
-          <h2 class="text-3xl md:text-5xl font-bold">Trusted Expert</h2>
-          <h3 class="text-xl md:text-3xl">Over 15 Years of <font class="font-bold">Excellence</font></h3>
-          <div class="lowercase mt-4 md:mt-6 text-sm md:text-lg text-gray-300">
+        <div class="col right text-center md:mr-20">
+          <h2 class="text-3xl md:text-5xl font-bold uppercase">Trusted Expert</h2>
+          <h3 class="text-xl md:text-3xl uppercase">Over 15 Years of <font class="font-bold">Excellence</font></h3>
+          <div class="mt-4 md:mt-6 text-sm md:text-lg text-gray-300 text-justify">
             <p>
-              Jordan Hewitt has spent fifteen years building and running production software:
-              Linux servers, APIs, databases, and the quiet plumbing that keeps business
-              systems alive. Damn Good Technology brings that depth to small and mid-sized
-              businesses in Portland, OR and beyond — one focused project at a time, with a
-              senior engineer doing the work instead of an agency assembly line. Every
-              engagement includes plain-English explanations, clear documentation, and a
-              written quote before any work begins.
+              Jordan Hewitt has spent fifteen years building and running production software: Linux servers, APIs,
+              databases, and the quiet plumbing that keeps business systems alive. Damn Good Technology brings that
+              depth to small and mid-sized businesses in Portland, OR and beyond — one focused project at a time, with a
+              senior engineer doing the work instead of an agency assembly line. Every engagement includes plain-English
+              explanations, clear documentation, and a written quote before any work begins.
             </p>
           </div>
         </div>
@@ -98,56 +69,51 @@
     </div>
   </div>
 
-  <div class="content-center text-center uppercase">
+  <div class="content-center text-center">
     <div class="p-4 md:p-10 bg-gray-900 text-yellow-600">
       <h2 class="text-2xl sm:text-3xl md:text-5xl font-bold">Eliminate Manual Work</h2>
-      <hr class="my-2 mx-8 md:mx-40" />
+      <hr class="my-4 mx-auto w-3xl" />
       <h2 class="text-2xl sm:text-3xl md:text-5xl font-bold">Get More Done</h2>
-      <h3 class="text-xl md:text-3xl font-bold">AI &amp; Workflow Automation</h3>
+      <h3 class="text-xl md:text-3xl font-bold pt-4">AI &amp; Workflow Automation</h3>
       <div class="pricing-box">
         <div class="text-lg">1 Workflow / 1 AI Agent</div>
         <div class="text-2xl font-bold">from $999</div>
       </div>
-      <div class="lowercase mt-6 text-sm md:text-lg text-gray-300">
+      <div class="mt-6 text-sm md:text-lg text-gray-300">
         <p>
-          Most small businesses lose hours every week to copy-paste work: updating spreadsheets,
-          chasing status, replying to the same emails, moving data between tools. Jordan builds
-          the workflows and AI agents that end it — Zapier, Make, and n8n for simple steps, and
-          custom Python or JavaScript when the job needs real logic. An agent can read incoming
-          support tickets, draft a reply in your voice, and hand you a one-click approval. You
-          get a fixed quote, a written timeline, and documentation, so the system keeps working
-          after launch.
+          Most small businesses lose hours every week to copy-paste work: updating spreadsheets, chasing status,
+          replying to the same emails, moving data between tools. Jordan builds the workflows and AI agents that end it
+          — Zapier, Make, and n8n for simple steps, and custom Python or JavaScript when the job needs real logic. An
+          agent can read incoming support tickets, draft a reply in your voice, and hand you a one-click approval. You
+          get a fixed quote, a written timeline, and documentation, so the system keeps working after launch.
         </p>
       </div>
     </div>
   </div>
 
-  <div class="content-center text-center uppercase">
+  <div class="content-center text-center">
     <div class="p-6 md:p-20 bg-gray-800 text-yellow-600">
-      <h2 class="text-2xl sm:text-4xl md:text-5xl font-bold">
-        Serve Your People
-      </h2>
-      <h3 class="text-xl md:text-3xl font-bold">Customer-Facing Website</h3>
-      <div class="pricing-box">
+      <h2 class="text-2xl sm:text-4xl md:text-5xl font-bold uppercase">Serve Your People</h2>
+      <h3 class="text-xl md:text-3xl font-bold uppercase pt-4">Customer-Facing Website</h3>
+      <div class="pricing-box uppercase">
         <div class="text-lg">1 Website</div>
         <div class="text-2xl font-bold">from $1,299</div>
       </div>
-      <div class="lowercase mt-6 text-sm md:text-lg text-gray-300">
+      <div class="mt-6 text-sm md:text-lg text-gray-300">
         <p>
-          A customer-facing website is a promise you can actually keep: fast to load, readable
-          on any device, and easy to update when your hours, menu, or services change. Jordan
-          builds custom sites on modern, lightweight technology — no bloated page builders, no
-          monthly platform fees — that rank well in search and load in a blink. Every site
-          ships with the meta data and structured markup that help both human visitors and AI
+          A customer-facing website is a promise you can actually keep: fast to load, readable on any device, and easy
+          to update when your hours, menu, or services change. Jordan builds custom sites on modern, lightweight
+          technology — no bloated page builders, no monthly platform fees — that rank well in search and load in a
+          blink. Every site ships with the meta data and structured markup that help both human visitors and AI
           assistants find your business and describe it accurately.
         </p>
       </div>
     </div>
   </div>
 
-<div class="bg-gray-900 text-white text-center p-2 lowercase">
+  <div class="bg-gray-900 text-white text-center p-2 lowercase">
     ☝🏻 <font class="font-bold">Note:</font> Splash above animated and rendered by me.
-</div>
+  </div>
 
   <div class="content-center text-center uppercase bg-black text-white">
     <h3 class="p-4 md:p-10">Schedule a free 1-hour consultation</h3>

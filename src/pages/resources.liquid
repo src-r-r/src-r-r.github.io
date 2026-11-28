@@ -13,14 +13,14 @@
     </p>
     </div>
 <p id="video-status" class="feed-status"></p>
-<div id="video-grid" class="flex flex-wrap">
+<div id="video-grid" class="resource-grid">
 {% for item in youtube %}
     {% include "_includes/thumbnail_link.liquid" %}
 {% endfor %}
 </div>
 <h2 class="text-3xl resource-title">Articles</h2>
 <p id="article-status" class="feed-status"></p>
-<div id="article-grid" class="flex flex-wrap">
+<div id="article-grid" class="resource-grid">
 {% for item in medium %}
     {% include "_includes/thumbnail_link.liquid" %}
 {% endfor %}

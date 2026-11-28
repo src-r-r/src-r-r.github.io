@@ -120,7 +120,7 @@ function normUrl(url: string): string {
 function readBakedCards(grid: HTMLElement): Item[] {
     return Array.from(grid.querySelectorAll<HTMLElement>(".card"))
         .map((card) => {
-            const url = card.getAttribute("data-url") ?? card.querySelector("a")?.getAttribute("href") ?? "";
+            const url = card.getAttribute("data-url") ?? card.getAttribute("href") ?? card.querySelector("a")?.getAttribute("href") ?? "";
             const date = new Date(card.getAttribute("data-date") ?? "");
             const title = card.querySelector(".card-title")?.textContent?.trim() ?? "";
             const thumbnail = card.querySelector("img.thumbnail")?.getAttribute("src") || undefined;
@@ -152,8 +152,11 @@ function mergeItems(live: Item[], baked: Item[]): Item[] {
 
 /** Same card markup as src/_includes/thumbnail_link.liquid. */
 function renderCard(item: Item): HTMLElement {
-    const card = document.createElement("div");
+    const card = document.createElement("a");
     card.className = "card";
+    card.href = item.url;
+    card.target = "_blank";
+    card.rel = "noopener noreferrer";
     card.setAttribute("data-url", item.url);
     card.setAttribute("data-date", item.date.toISOString());
 
@@ -161,15 +164,18 @@ function renderCard(item: Item): HTMLElement {
     header.className = "card-header";
 
     if (item.thumbnail) {
-        const a = document.createElement("a");
-        a.href = item.url;
         const img = document.createElement("img");
         img.src = item.thumbnail;
         img.alt = item.title;
         img.className = "thumbnail";
         img.loading = "lazy";
-        a.append(img);
-        header.append(a);
+        header.append(img);
+    } else {
+        const placeholder = document.createElement("div");
+        placeholder.className = "thumbnail-placeholder";
+        placeholder.setAttribute("role", "img");
+        placeholder.setAttribute("aria-label", item.title);
+        header.append(placeholder);
     }
 
     const title = document.createElement("h3");
