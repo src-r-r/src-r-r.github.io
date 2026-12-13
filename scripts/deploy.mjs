@@ -40,8 +40,8 @@ const DRY_RUN = process.argv.includes("--dry-run");
 // ship with the site. (CNAME is handled separately, from the repo root.)
 const SRC_ASSETS = [
 	"favicon.svg",
-	"sitemap.xml",
-	"robots.txt",
+	"public/sitemap.xml",
+	"public/robots.txt",
 	"images/og-image.png",
 ];
 
