@@ -1,10 +1,14 @@
 {% layout "_layouts/dgtstatic/skeleton.liquid" %}
-{% block meta_description %}AI & automation consultant in Portland, OR. Jordan Hewitt (Damn Good Technology) builds custom AI agents, workflow automation, and websites for small businesses. 15+ years experience. Free consultation.{% endblock %}
+{% block meta_description %}{% endblock %}
 
 
 {% block other_meta %}
   <!-- Canonical URL -->
+  {% if page.url == "/" %}
+  <link rel="canonical" href="https://damngood.tech/">
+  {% else %}
   <link rel="canonical" href="https://damngood.tech{{ page.url | replace: "/index.html", "/" }}">
+  {% endif %}
 
   <!-- Open Graph Meta Tags -->
   <meta property="og:url" content="https://damngood.tech{{ page.url | replace: "/index.html", "/" }}" />

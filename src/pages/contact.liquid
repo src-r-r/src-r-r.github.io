@@ -1,0 +1,70 @@
+{% layout '_layouts/dgtstatic/base.liquid' %}
+{% block title %}Contact Jordan Hewitt — AI & Automation Consultant — Portland, OR{% endblock %}
+{% assign social_title = 'Contact Jordan Hewitt — AI & Automation Consultant — Portland, OR' %}
+{% assign social_description = "Schedule a free consultation with Jordan Hewitt, AI & automation consultant in Portland, OR. Let's discuss your project." %}
+{% block meta_description %}Schedule a free consultation with Jordan Hewitt — AI & automation consultant in Portland, OR. Let's discuss your project needs.{% endblock %}
+{% block jsonld_extra %},
+    {
+      "@type": "ContactPage",
+      "name": "Contact Jordan Hewitt",
+      "url": "https://damngood.tech/pages/contact/",
+      "publisher": {
+        "@type": "Person",
+        "name": "Jordan Hewitt"
+      }
+    }{% endblock %}
+{% block main %}
+  <div class="flex flex-col min-h-[60vh] items-center justify-center px-1 py-1">
+    <h1 class="text-3xl text-center">Is Your Team Needing an Extra Hand?</h1>
+    <p class="text-center text-xl mt-2">I've got your back.</p>
+    <a
+      class="mt-6 mb-4 btn btn-primary btn-large inline-flex items-center gap-3"
+      href="https://calendar.proton.me/bookings#TjkTr-6D_VX0tCcdqWL4AGMGAu8qE4lyJ7vesc3IWn8="
+      rel="noopener noreferrer"
+      title="Schedule a chat with Jordan Hewitt"
+    >
+        <svg class="w-6 h-6 shrink-0" role="img" fill="white" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Calendar</title><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V10h14z"/></svg>
+        Schedule a Chat
+    </a>
+    <h2 class="text-2xl text-center mt-4 mb-2">The process is simple:</h2>
+    <ol class="list-decimal text-left max-w-2xl pl-8">
+      <li>
+        <font class="font-extrabold">Initial Call.</font> During this call I'll discuss what your team is currently
+        dealing with.
+        <ul class="list-disc text-gray-600 pl-4">
+          <li>
+            If it's a <font class="font-bold">one-off or per-diem</font> job, I'll walk through expectations,
+            requirements, and timeline.
+          </li>
+          <li>
+            If it's <font class="font-bold">another type of role</font> (part-time, full-time, temp, etc.), I'll
+            discuss a game plan for initial projects I'll take on once I'm onboarded.
+          </li>
+        </ul>
+      </li>
+      <li>
+        <font class="font-extrabold">Project Start.</font> I'll start on the project, providing frequent updates
+        throughout. If this is a more permanent arrangement, this will be status updates on the various tasks. If it's
+        for something one-off, this will be continuous updates on the project.
+      </li>
+      <li>
+        <font class="font-extrabold">Project Completion.</font> Obviously, this will only be for one-off projects.
+        I'll get the final project OK from you and give you access to your project. This includes the code, the GitHub
+        repo, and any AI skills related to the project.
+      </li>
+    </ol>
+    <h2 class="text-3xl mt-5 mb-4">Prefer to email directly?</h2>
+    <p class="text-center text-gray-600 max-w-2xl">Not quite sure what you need yet?<br />That's fine.<br/>Just send an email and I'll do my best to respond within one business day.</p>
+    <div class="mt-6 mb-6 flex flex-wrap justify-center gap-4">
+      <a
+        class="btn btn-primary btn-large inline-flex items-center gap-3"
+        href="mailto:jordan@damngood.tech"
+        rel="noopener noreferrer"
+        title="Send an email to Jordan Hewitt"
+      >
+        <svg class="w-6 h-6 shrink-0" role="img" fill="white" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Email</title><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        Send an email
+      </a>
+    </div>
+  </div>
+{% endblock %}

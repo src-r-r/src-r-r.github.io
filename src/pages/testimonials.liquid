@@ -1,10 +1,36 @@
 {% layout "_layouts/dgtstatic/base.liquid" %}
 
-{% block meta_description %}Read what clients say about Jordan Hewitt — five-star reviews from Upwork, LinkedIn, and Guru. Trusted AI &amp; Automation expert in Portland.{% endblock %}
-{% assign social_title = "Testimonials about Jordan Hewitt" %}
-{% assign social_description = "Read what clients say about Jordan Hewitt — five-star reviews from Upwork, LinkedIn, and Guru. Trusted AI & Automation expert in Portland." %}
+{% block meta_description %}Five-star reviews and testimonials for Jordan Hewitt — AI & automation consultant in Portland, OR. Real client feedback from Upwork, LinkedIn, and Guru.{% endblock %}
+{% assign social_title = "Testimonials — Jordan Hewitt, AI & Automation Consultant" %}
+{% assign social_description = "Five-star reviews and testimonials for Jordan Hewitt — AI & automation consultant in Portland, OR. Real client feedback from Upwork, LinkedIn, and Guru." %}
 
-{% block title %}DamnGoodTech - Testimonials about Jordan Hewitt{% endblock %}
+{% block title %}Testimonials — Jordan Hewitt, AI & Automation Consultant — Portland, OR{% endblock %}
+
+{% block jsonld_extra %},
+    {
+      "@type": "Person",
+      "name": "Jordan Hewitt",
+      "review": [
+        {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Kenneth" },
+          "reviewBody": "Jordan is a talented software engineer and developer. I worked with Jordan in a cross-functional position. What impressed me most about Jordan was his ability to provide current and sustainable solutions to technical problems.",
+          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
+        },
+        {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Christopher Rathberg" },
+          "reviewBody": "One of the things I appreciate most about Jordan is his unique perspective on problems. The results are fantastic. He is able to provide a lot of value very quickly.",
+          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
+        },
+        {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Sally" },
+          "reviewBody": "Jordan is extremely professional and organized. Upon meeting him, he listened carefully to what I needed and gave feedback as to how best to accomplish my needs. He worked in a timely manner.",
+          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
+        }
+      ]
+    }{% endblock %}
 
 {% block "main" %}
 
