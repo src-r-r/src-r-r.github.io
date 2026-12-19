@@ -134,7 +134,6 @@ Rules:
 
 ## 7. Open items (user-side, tracked in TODO.md)
 
-- Verify Proton booking link end-to-end (hash-fragment URLs break silently).
 - Google Business Profile: complete/accurate (local SEO).
 - Real client case-study data for `projects.json` (when it exists).
 - Rumble channel/video descriptions; Proton inbox filters.

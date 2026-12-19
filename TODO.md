@@ -19,4 +19,4 @@
 - [x] Commit
 
 ## 5. Deploy
-- [ ] `pnpm run ship` when user approves
+- [x] `pnpm run ship` when user approves (shipped 2026-12-19)
