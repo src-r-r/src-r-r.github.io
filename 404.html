@@ -35,7 +35,9 @@
 
   <!-- Umami Analytics -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="0de151e8-3d73-4b14-acf3-2bdf783d46b8"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-DV-8yy9g.css">
+  <!-- Global behaviors: CTA click tracking (Umami) + anti-harvest mailto links -->
+  <script type="module" crossorigin src="/assets/index-JfPDzrnE.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Z_JQJjqf.css">
 </head>
 
 <body>
@@ -53,7 +55,7 @@
     <a href="/pages/testimonials/" class="nav-link">Testimonials</a>
   </nav>
   <nav class="flex flex-wrap justify-center md:flex-nowrap md:justify-end">
-    <a href="/pages/contact/" class="nav-link font-extrabold">&#9993; Get In Touch</a>
+    <a href="/pages/contact/" class="nav-link font-extrabold">&#128197; Book a Call</a>
   </nav>
 </nav>
 
@@ -75,7 +77,7 @@
         <a class="m-2 btn btn-secondary btn-large" href="/pages/resources/">Free Resources</a>
       </div>
       <p class="mt-8 text-gray-300">
-        Or <a href="mailto:jordan@damngood.tech" class="text-yellow-500 underline">email me directly</a>.
+        Or <a class="js-mailto text-yellow-500 underline" data-umami="cta_email">email me directly</a>.
       </p>
     </div>
   </div>
@@ -224,6 +226,18 @@
     </div>
 </div>
 
+
+
+<div class="fixed bottom-0 left-0 right-0 z-50 bg-black border-t-4 border-orange-700 p-3 md:hidden">
+  <a
+    class="block w-full text-center p-2 btn btn-primary btn-large"
+    href="https://calendar.proton.me/bookings#TjkTr-6D_VX0tCcdqWL4AGMGAu8qE4lyJ7vesc3IWn8="
+    data-umami="cta_book_chat"
+    rel="noopener noreferrer"
+  > Book a Free 30-Minute Call </a>
+</div>
+
+<div class="h-20 bg-black md:hidden" aria-hidden="true"></div>
 
 
 

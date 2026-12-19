@@ -3,9 +3,9 @@
 
 <head>
   <meta charset="utf-8">
-  <title>Contact Jordan Hewitt — AI & Automation Consultant — Portland, OR</title>
+  <title>Contact | AI & Automation Consultant, Portland OR</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Schedule a free consultation with Jordan Hewitt — AI & automation consultant in Portland, OR. Let's discuss your project needs.">
+  <meta name="description" content="Book a free 30-minute call with Jordan Hewitt — AI & automation consultant in Portland, OR. Leave with a written scope and a fixed quote, no obligation.">
   <meta name="author" content="Jordan Hewitt">
   <meta name="robots" content="index, follow">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -21,7 +21,7 @@
   <meta property="og:site_name" content="Damn Good Technology" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Contact Jordan Hewitt — AI & Automation Consultant — Portland, OR" />
-  <meta property="og:description" content="Schedule a free consultation with Jordan Hewitt, AI & automation consultant in Portland, OR. Let's discuss your project." />
+  <meta property="og:description" content="Book a free 30-minute call with Jordan Hewitt, AI & automation consultant in Portland, OR. You leave with a written scope and a fixed quote." />
   <meta property="og:image" content="https://damngood.tech/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -32,7 +32,7 @@
   <meta property="twitter:site" content="@DamnGoodTech" />
   <meta property="twitter:creator" content="@DamnGoodTech" />
   <meta property="twitter:title" content="Contact Jordan Hewitt — AI & Automation Consultant — Portland, OR" />
-  <meta property="twitter:description" content="Schedule a free consultation with Jordan Hewitt, AI & automation consultant in Portland, OR. Let's discuss your project." />
+  <meta property="twitter:description" content="Book a free 30-minute call with Jordan Hewitt, AI & automation consultant in Portland, OR. You leave with a written scope and a fixed quote." />
   <meta property="twitter:image" content="https://damngood.tech/images/og-image.png">
   <meta property="twitter:url" content="https://damngood.tech/pages/contact/" />
 
@@ -50,7 +50,6 @@
         "@type": "Person",
         "name": "Jordan Hewitt",
         "url": "https://damngood.tech/",
-        "email": "mailto:jordan@damngood.tech",
         "jobTitle": "AI & Automation Expert",
         "description": "Jordan Hewitt (Damn Good Technology) is a Portland-based AI and Automation Expert. Practice kindness. Innovate radically.",
         "address": {
@@ -104,7 +103,9 @@
 
   <!-- Umami Analytics -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="0de151e8-3d73-4b14-acf3-2bdf783d46b8"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-DV-8yy9g.css">
+  <!-- Global behaviors: CTA click tracking (Umami) + anti-harvest mailto links -->
+  <script type="module" crossorigin src="/assets/index-JfPDzrnE.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Z_JQJjqf.css">
 </head>
 
 <body>
@@ -122,7 +123,7 @@
     <a href="/pages/testimonials/" class="nav-link">Testimonials</a>
   </nav>
   <nav class="flex flex-wrap justify-center md:flex-nowrap md:justify-end">
-    <a href="/pages/contact/" class="nav-link font-extrabold">&#9993; Get In Touch</a>
+    <a href="/pages/contact/" class="nav-link font-extrabold">&#128197; Book a Call</a>
   </nav>
 </nav>
 
@@ -136,12 +137,17 @@
     <a
       class="mt-6 mb-4 btn btn-primary btn-large inline-flex items-center gap-3"
       href="https://calendar.proton.me/bookings#TjkTr-6D_VX0tCcdqWL4AGMGAu8qE4lyJ7vesc3IWn8="
+      data-umami="cta_book_chat"
       rel="noopener noreferrer"
-      title="Schedule a chat with Jordan Hewitt"
+      title="Book a free 30-minute call with Jordan Hewitt"
     >
         <svg class="w-6 h-6 shrink-0" role="img" fill="white" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Calendar</title><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V10h14z"/></svg>
-        Schedule a Chat
+        Book a Free 30-Minute Call
     </a>
+    <p class="text-center text-gray-600 max-w-2xl mt-2">
+      You will leave with a <span class="font-bold text-gray-800">written scope and a fixed quote</span> —
+      even if we never work together.
+    </p>
     <h2 class="text-2xl text-center mt-4 mb-2">The process is simple:</h2>
     <ol class="list-decimal text-left max-w-2xl pl-8">
       <li>
@@ -173,14 +179,23 @@
     <p class="text-center text-gray-600 max-w-2xl">Not quite sure what you need yet?<br />That's fine.<br/>Just send an email and I'll do my best to respond within one business day.</p>
     <div class="mt-6 mb-6 flex flex-wrap justify-center gap-4">
       <a
-        class="btn btn-primary btn-large inline-flex items-center gap-3"
-        href="mailto:jordan@damngood.tech"
+        class="btn btn-primary btn-large inline-flex items-center gap-3 js-mailto"
+        data-umami="cta_email"
         rel="noopener noreferrer"
         title="Send an email to Jordan Hewitt"
       >
         <svg class="w-6 h-6 shrink-0" role="img" fill="white" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Email</title><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
         Send an email
       </a>
+    </div>
+    <div class="mt-2 p-4 max-w-2xl text-center">
+      <p class="italic">"Jordan is a talented software engineer and developer. What impressed me most about
+      Jordan was his ability to provide current and sustainable solutions to technical problems."</p>
+      <p class="mt-2">— Kenneth, 5-star client review</p>
+      <p class="mt-3">
+        <a href="/pages/testimonials/" class="text-orange-600 underline">Read more client feedback</a>
+        · <a href="/pages/projects/" class="text-orange-600 underline">See recent projects</a>
+      </p>
     </div>
   </div>
 
@@ -328,6 +343,18 @@
     </div>
 </div>
 
+
+
+<div class="fixed bottom-0 left-0 right-0 z-50 bg-black border-t-4 border-orange-700 p-3 md:hidden">
+  <a
+    class="block w-full text-center p-2 btn btn-primary btn-large"
+    href="https://calendar.proton.me/bookings#TjkTr-6D_VX0tCcdqWL4AGMGAu8qE4lyJ7vesc3IWn8="
+    data-umami="cta_book_chat"
+    rel="noopener noreferrer"
+  > Book a Free 30-Minute Call </a>
+</div>
+
+<div class="h-20 bg-black md:hidden" aria-hidden="true"></div>
 
 
 

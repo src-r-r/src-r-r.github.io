@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="utf-8">
-  <title>FAQs | Jordan Hewitt | AI &amp; Automation Consultant — Portland, OR</title>
+  <title>FAQs | AI &amp; Automation Consultant, Portland OR</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Answers to real client questions about AI automation: what an AI agent is, how much it costs, how long projects take, Zapier vs Make vs custom code, and how we work together.">
   <meta name="author" content="Jordan Hewitt">
@@ -51,7 +51,6 @@
         "@type": "Person",
         "name": "Jordan Hewitt",
         "url": "https://damngood.tech/",
-        "email": "mailto:jordan@damngood.tech",
         "jobTitle": "AI & Automation Expert",
         "description": "Jordan Hewitt (Damn Good Technology) is a Portland-based AI and Automation Expert. Practice kindness. Innovate radically.",
         "address": {
@@ -181,7 +180,9 @@
 
   <!-- Umami Analytics -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="0de151e8-3d73-4b14-acf3-2bdf783d46b8"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-DV-8yy9g.css">
+  <!-- Global behaviors: CTA click tracking (Umami) + anti-harvest mailto links -->
+  <script type="module" crossorigin src="/assets/index-JfPDzrnE.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Z_JQJjqf.css">
 </head>
 
 <body>
@@ -199,7 +200,7 @@
     <a href="/pages/testimonials/" class="nav-link">Testimonials</a>
   </nav>
   <nav class="flex flex-wrap justify-center md:flex-nowrap md:justify-end">
-    <a href="/pages/contact/" class="nav-link font-extrabold">&#9993; Get In Touch</a>
+    <a href="/pages/contact/" class="nav-link font-extrabold">&#128197; Book a Call</a>
   </nav>
 </nav>
 
@@ -210,10 +211,11 @@
 
 <h1 class="page-hero-title">Frequently Asked Questions</h1>
 
+<div class="px-4 md:px-8">
 <p class="max-w-5xl my-5 mx-5 p-auto">
   These are the questions small business owners actually ask me before we start,
   answered the way I would answer them over coffee. If yours is not here,
-  <a href="mailto:jordan@damngood.tech" class="text-orange-600">ask me directly</a> —
+  <a class="js-mailto text-orange-600" data-umami="cta_email">ask me directly</a> —
   the first conversation is free.
 </p>
 
@@ -317,11 +319,23 @@
   <a href="/pages/resources/" class="text-orange-600">free resources feed</a> has 75+
   articles on AI, automation, and building for the web.
 </p>
+</div>
 
 <div class="content-center text-center uppercase bg-black text-white my-8">
-    <h3 class="p-4">Ready to stop doing manual work?</h3>
-    <div class="p-4 pb-8">
-      <a class="p-2 btn btn-primary btn-large" href="mailto:jordan@damngood.tech"> Let's Get Started! </a>
+    <h3 class="p-4 text-2xl md:text-4xl font-bold">Ready to stop doing manual work?</h3>
+    <p class="max-w-3xl mx-auto px-4 text-gray-300">
+      Book a free 30-minute call. Walk me through one or two processes that eat your time, and
+      you leave with a <span class="font-bold text-white">written scope and a fixed quote</span> —
+      no obligation, no jargon.
+    </p>
+    <div class="p-4 pb-8 flex flex-wrap justify-center">
+      <a
+        class="m-2 p-2 btn btn-primary btn-large"
+        href="https://calendar.proton.me/bookings#TjkTr-6D_VX0tCcdqWL4AGMGAu8qE4lyJ7vesc3IWn8="
+        data-umami="cta_book_chat"
+        rel="noopener noreferrer"
+      > Book a Free 30-Minute Call </a>
+      <a class="m-2 p-2 btn btn-large js-mailto" data-umami="cta_email"> Or Email Me </a>
     </div>
 </div>
 
@@ -470,6 +484,18 @@
     </div>
 </div>
 
+
+
+<div class="fixed bottom-0 left-0 right-0 z-50 bg-black border-t-4 border-orange-700 p-3 md:hidden">
+  <a
+    class="block w-full text-center p-2 btn btn-primary btn-large"
+    href="https://calendar.proton.me/bookings#TjkTr-6D_VX0tCcdqWL4AGMGAu8qE4lyJ7vesc3IWn8="
+    data-umami="cta_book_chat"
+    rel="noopener noreferrer"
+  > Book a Free 30-Minute Call </a>
+</div>
+
+<div class="h-20 bg-black md:hidden" aria-hidden="true"></div>
 
 
 
