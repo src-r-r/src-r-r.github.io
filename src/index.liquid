@@ -6,7 +6,7 @@
 {% block jsonld_extra -%}
   , { "@type": "ProfessionalService", "name": "Damn Good Technology", "description": "AI and automation consulting in
   Portland, OR: custom AI agents, workflow automation (Zapier, Make, n8n, APIs), and customer-facing websites for small
-  and mid-sized businesses.", "url": "https://damngood.tech/", "email": "jordan@damngood.tech", "founder": { "@type":
+  and mid-sized businesses.", "url": "https://damngood.tech/", "founder": { "@type":
   "Person", "name": "Jordan Hewitt" }, "address": { "@type": "PostalAddress", "addressLocality": "Portland",
   "addressRegion": "OR", "addressCountry": "US" }, "areaServed": "Portland, OR", "priceRange": "$999+",
   "hasOfferCatalog": { "@type": "OfferCatalog", "name": "Services", "itemListElement": [ { "@type": "Offer",
@@ -41,7 +41,7 @@
         >
       </h1>
       <div class="action-buttons flex flex-wrap justify-center p-4 md:p-7">
-        <a class="m-2 btn btn-primary btn-large" href="mailto:jordan@damngood.tech"> Hire Me </a>
+        <a class="m-2 btn btn-primary btn-large js-mailto" data-umami="cta_email"> Hire Me </a>
         <a class="m-2 btn btn-secondary btn-large" href="/pages/resources/"> Free Resources </a>
       </div>
     </div>
@@ -118,7 +118,7 @@
   <div class="content-center text-center uppercase bg-black text-white">
     <h3 class="p-4 md:p-10">Schedule a free 1-hour consultation</h3>
     <div class="p-4">
-      <a class="p-2 btn btn-primary btn-large" href="mailto:jordan@damngood.tech"> Let's Get Started! </a>
+      <a class="p-2 btn btn-primary btn-large js-mailto" data-umami="cta_email"> Let’s Get Started! </a>
     </div>
   </div>
 {% endblock %}
