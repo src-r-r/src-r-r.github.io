@@ -1,6 +1,6 @@
 {% layout "_layouts/dgtstatic/base.liquid" %}
 {% block jsonld_extra %}{% endblock %}
-{% block title %}Free Tech Resources | Jordan Hewitt | AI &amp; Automation Consultant — Portland, OR{% endblock %}
+{% block title %}Free Resources | AI &amp; Automation Consultant, Portland OR{% endblock %}
 {% block meta_description %}Free tech resources from Damn Good Technology — Jordan Hewitt's YouTube videos and Medium articles on AI, automation, and software.{% endblock %}
 {% assign social_title = "Free Tech Resources | Jordan Hewitt | AI & Automation Consultant — Portland, OR" %}
 {% assign social_description = "Free tech resources from Damn Good Technology — Jordan Hewitt's YouTube videos and Medium articles on AI, automation, and software." %}
@@ -26,6 +26,25 @@
     {% include "_includes/thumbnail_link.liquid" %}
 {% endfor %}
 </div>
+
+<div class="content-center text-center uppercase bg-black text-white my-8">
+  <h3 class="p-4 text-2xl md:text-4xl font-bold">Would rather skip the DIY?</h3>
+  <p class="max-w-3xl mx-auto px-4 text-gray-300">
+    These videos and articles stay free. If you would rather have a senior engineer do the AI and
+    automation for your business, book a free 30-minute call — you leave with a
+    <span class="font-bold text-white">written scope and a fixed quote</span>, no obligation.
+  </p>
+  <div class="p-4 pb-8 flex flex-wrap justify-center">
+    <a
+      class="m-2 p-2 btn btn-primary btn-large"
+      href="https://calendar.proton.me/bookings#TjkTr-6D_VX0tCcdqWL4AGMGAu8qE4lyJ7vesc3IWn8="
+      data-umami="cta_book_chat"
+      rel="noopener noreferrer"
+    > Book a Free 30-Minute Call </a>
+    <a class="m-2 p-2 btn btn-large js-mailto" data-umami="cta_email"> Or Email Me </a>
+  </div>
+</div>
+
 {% endblock %}
 {% block extra_scripts %}
     <script src='/assets/scripts/dgtstatic/resources.js' type="module"></script>

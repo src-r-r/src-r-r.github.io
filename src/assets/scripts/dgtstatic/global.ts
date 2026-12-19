@@ -9,7 +9,8 @@
  * 2. Umami click tracking. Any element carrying `data-umami="<event name>"`
  *    fires `umami.track(name)` on click, via a single delegated listener.
  *    Event names: `cta_email` (any mailto link), `cta_book_chat`
- *    (Proton booking calendar link on the contact page).
+ *    (Proton booking calendar link — used sitewide, including the
+ *    sticky mobile CTA bar in the base layout).
  */
 
 declare global {

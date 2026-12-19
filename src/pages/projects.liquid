@@ -1,6 +1,6 @@
 {% layout "_layouts/dgtstatic/base.liquid" %}
 
-{% block title %}Software Projects | Jordan Hewitt | AI &amp; Automation Consultant — Portland, OR{% endblock %}
+{% block title %}Projects | AI &amp; Automation Consultant, Portland OR{% endblock %}
 
 {% block jsonld_extra %}{% endblock %}
 {% block meta_description %}Explore software projects built by Jordan Hewitt: open-source apps, plugins, and tools spanning Python, JavaScript, and more.{% endblock %}
@@ -34,6 +34,24 @@
             </div>
         </div>
     {% endfor %}
+</div>
+
+<div class="content-center text-center uppercase bg-black text-white my-8">
+  <h3 class="p-4 text-2xl md:text-4xl font-bold">Want something like this for your business?</h3>
+  <p class="max-w-3xl mx-auto px-4 text-gray-300">
+    These are personal open-source projects. The work I do for clients is custom — automations
+    and websites built around your actual processes. Book a free 30-minute call and you leave
+    with a <span class="font-bold text-white">written scope and a fixed quote</span>, no obligation.
+  </p>
+  <div class="p-4 pb-8 flex flex-wrap justify-center">
+    <a
+      class="m-2 p-2 btn btn-primary btn-large"
+      href="https://calendar.proton.me/bookings#TjkTr-6D_VX0tCcdqWL4AGMGAu8qE4lyJ7vesc3IWn8="
+      data-umami="cta_book_chat"
+      rel="noopener noreferrer"
+    > Book a Free 30-Minute Call </a>
+    <a class="m-2 p-2 btn btn-large js-mailto" data-umami="cta_email"> Or Email Me </a>
+  </div>
 </div>
 
 {% endblock %}

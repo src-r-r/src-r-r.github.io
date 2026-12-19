@@ -102,4 +102,16 @@
 
 {%  include "_includes/footer.liquid" %}
 
+{% comment %} Sticky mobile CTA: a booking button that stays in reach while scrolling (mobile only) {% endcomment %}
+<div class="fixed bottom-0 left-0 right-0 z-50 bg-black border-t-4 border-orange-700 p-3 md:hidden">
+  <a
+    class="block w-full text-center p-2 btn btn-primary btn-large"
+    href="https://calendar.proton.me/bookings#TjkTr-6D_VX0tCcdqWL4AGMGAu8qE4lyJ7vesc3IWn8="
+    data-umami="cta_book_chat"
+    rel="noopener noreferrer"
+  > Book a Free 30-Minute Call </a>
+</div>
+{% comment %} Spacer so the fixed bar never covers the footer on mobile {% endcomment %}
+<div class="h-20 bg-black md:hidden" aria-hidden="true"></div>
+
 {% endblock %}

@@ -27,3 +27,4 @@ automations
 Eleventy
 Vite
 Rollup
+umami
